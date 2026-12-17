@@ -1,14 +1,5 @@
 [
   {
-    "id": "ping-1797150630652-j9rij4",
-    "timestamp": "2026-12-13T08:30:29.653Z",
-    "status": 200,
-    "statusText": "OK",
-    "responseTimeMs": 999,
-    "success": true,
-    "targetUrl": "https://ipad-pdf.onrender.com"
-  },
-  {
     "id": "ping-1797150932080-1wg3qt",
     "timestamp": "2026-12-13T08:35:32.013Z",
     "status": 200,
@@ -8996,6 +8987,15 @@
     "status": 503,
     "statusText": "Service Unavailable",
     "responseTimeMs": 241,
+    "success": false,
+    "targetUrl": "https://ipad-pdf.onrender.com"
+  },
+  {
+    "id": "ping-1797469034762-bwnpyz",
+    "timestamp": "2026-12-17T00:57:14.592Z",
+    "status": 503,
+    "statusText": "Service Unavailable",
+    "responseTimeMs": 170,
     "success": false,
     "targetUrl": "https://ipad-pdf.onrender.com"
   }
