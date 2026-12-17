@@ -1,14 +1,5 @@
 [
   {
-    "id": "ping-1797104633458-rpvshl",
-    "timestamp": "2026-12-12T19:43:53.164Z",
-    "status": 200,
-    "statusText": "OK",
-    "responseTimeMs": 293,
-    "success": true,
-    "targetUrl": "https://gambot-wgnn.onrender.com"
-  },
-  {
     "id": "ping-1797104636072-d68dnm",
     "timestamp": "2026-12-12T19:43:54.907Z",
     "status": 200,
@@ -8996,6 +8987,15 @@
     "status": 503,
     "statusText": "Service Unavailable",
     "responseTimeMs": 183,
+    "success": false,
+    "targetUrl": "https://gambot-wgnn.onrender.com"
+  },
+  {
+    "id": "ping-1797465634379-g487z8",
+    "timestamp": "2026-12-17T00:00:34.181Z",
+    "status": 503,
+    "statusText": "Service Unavailable",
+    "responseTimeMs": 198,
     "success": false,
     "targetUrl": "https://gambot-wgnn.onrender.com"
   }
