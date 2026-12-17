@@ -1,14 +1,5 @@
 [
   {
-    "id": "ping-1797428344804-l82iky",
-    "timestamp": "2026-12-16T13:39:04.641Z",
-    "status": 200,
-    "statusText": "OK",
-    "responseTimeMs": 163,
-    "success": true,
-    "targetUrl": "https://gambot-wgnn.onrender.com"
-  },
-  {
     "id": "ping-1797428347711-e0f88p",
     "timestamp": "2026-12-16T13:39:06.447Z",
     "status": 200,
@@ -8998,5 +8989,14 @@
     "responseTimeMs": 125,
     "success": false,
     "targetUrl": "https://gambot-wgnn.onrender.com"
+  },
+  {
+    "id": "ping-1797512363620-0fyiko",
+    "timestamp": "2026-12-17T12:59:23.197Z",
+    "status": 503,
+    "statusText": "Service Unavailable",
+    "responseTimeMs": 422,
+    "success": false,
+    "targetUrl": "https://ipad-pdf.onrender.com"
   }
 ]
